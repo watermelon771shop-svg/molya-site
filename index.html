@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f3f6fc">
+<meta name="description" content="Каталог MolyaShop: цифровые товары для игр и приложений. Кнопка «Купить на Playerok» открывает объявление товара.">
+<title>Каталог MolyaShop</title>
+<link rel="icon" type="image/svg+xml" href="assets/molya-mark.svg">
+<link rel="preload" href="assets/manrope-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css?v=d5b64e4105">
+<script src="theme.js?v=65c8b23478"></script>
+<script src="app.js?v=e75d6daeba" defer></script>
+</head>
+<body class="catalog">
+<a class="skip" href="#catalog">Перейти к каталогу</a>
+<div class="wrap topbar">
+ <header class="top">
+  <a class="brand" href="#/" aria-label="molya.SHOP — на главную"><img src="assets/molya-mark.svg" width="34" height="34" alt=""><span class="wordmark">molya<i>.</i><small>SHOP</small></span></a>
+  <div class="top__search" id="search-top"><label class="search" for="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><span class="vh">Поиск по каталогу</span><input id="search" type="search" placeholder="Поиск" autocomplete="off" enterkeyhint="search"></label></div>
+  <nav class="top__links" aria-label="Магазин на Playerok">
+   <button class="theme-btn" type="button" data-theme-toggle aria-pressed="false" aria-label="Включить ночную тему"><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+   <a class="btn btn--line ext only-wide" href="https://playerok.com/profile/MolyaShop" target="_blank" rel="noopener noreferrer">Профиль</a>
+   <a class="btn btn--line ext top__rev" href="https://playerok.com/profile/MolyaShop/reviews" target="_blank" rel="noopener noreferrer">Отзывы</a>
+  </nav>
+ </header>
+</div>
+
+<main id="home">
+ <div class="wrap">
+  <section class="hero" id="hero">
+   <div class="hero__text">
+    <h1>Каталог <span class="hl">MolyaShop</span></h1>
+    <p class="hero__g"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v5c0 4.4 3 8.3 7 9.5 4-1.2 7-5.1 7-9.5V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg>Гарантия на все товары</p>
+    <p class="hero__link"><a class="textlink ext" href="https://playerok.com/profile/MolyaShop" target="_blank" rel="noopener noreferrer">Профиль и отзывы на Playerok</a></p>
+   </div>
+  </section>
+
+  <section class="first" id="first" aria-labelledby="first-title"><h2 id="first-title">Витрина</h2><div class="grid" id="first-list"><div class="skel" aria-hidden="true"><span class="card card--show"><span class="show__head sk"></span><span class="card__body"><i class="sk sk--l"></i><i class="sk sk--l sk--s"></i><i class="sk sk--p"></i></span><i class="sk sk--b"></i></span><span class="card card--show"><span class="show__head sk"></span><span class="card__body"><i class="sk sk--l"></i><i class="sk sk--l sk--s"></i><i class="sk sk--p"></i></span><i class="sk sk--b"></i></span><span class="card card--show"><span class="show__head sk"></span><span class="card__body"><i class="sk sk--l"></i><i class="sk sk--l sk--s"></i><i class="sk sk--p"></i></span><i class="sk sk--b"></i></span><span class="card card--show"><span class="show__head sk"></span><span class="card__body"><i class="sk sk--l"></i><i class="sk sk--l sk--s"></i><i class="sk sk--p"></i></span><i class="sk sk--b"></i></span></div></div></section>
+
+  <a class="giftbar" id="gift-open" href="#/gifts"><span class="giftbar__ic giftbar__ic--emoji" aria-hidden="true">🎁</span><span class="giftbar__txt"><b>Подарок за 3 покупки</b><small>Узнать подробнее</small></span><span class="giftbar__go" aria-hidden="true">→</span><span class="mas giftbar__mas" aria-hidden="true"><img src="assets/iskorka-hi.webp" width="156" height="138" alt=""></span></a>
+
+  <section class="catalog" id="catalog" aria-labelledby="catalog-title">
+   <h2 id="catalog-title" class="vh">Каталог</h2>
+   <div id="groups"><p class="vh" id="groups-status" role="status">Загружаем каталог…</p><div class="skel" aria-hidden="true"><div class="strip-head"><h3>Каталоги</h3></div><div class="strip-wrap"><div class="strip"><span class="si"><i class="sk sk--ic"></i><i class="sk sk--t"></i></span><span class="si"><i class="sk sk--ic"></i><i class="sk sk--t"></i></span><span class="si"><i class="sk sk--ic"></i><i class="sk sk--t"></i></span><span class="si"><i class="sk sk--ic"></i><i class="sk sk--t"></i></span><span class="si"><i class="sk sk--ic"></i><i class="sk sk--t"></i></span><span class="si"><i class="sk sk--ic"></i><i class="sk sk--t"></i></span><span class="si"><i class="sk sk--ic"></i><i class="sk sk--t"></i></span><span class="si"><i class="sk sk--ic"></i><i class="sk sk--t"></i></span><span class="si"><i class="sk sk--ic"></i><i class="sk sk--t"></i></span><span class="si"><i class="sk sk--ic"></i><i class="sk sk--t"></i></span><span class="si"><i class="sk sk--ic"></i><i class="sk sk--t"></i></span></div></div><div class="showcase" data-show="all"><h3>Ещё <span class="hl">товары</span></h3><div class="chips"><i class="sk sk--c"></i><i class="sk sk--c"></i><i class="sk sk--c"></i></div><div class="grid"><span class="card card--show"><span class="show__head sk"></span><span class="card__body"><i class="sk sk--l"></i><i class="sk sk--l sk--s"></i><i class="sk sk--p"></i></span><i class="sk sk--b"></i></span><span class="card card--show"><span class="show__head sk"></span><span class="card__body"><i class="sk sk--l"></i><i class="sk sk--l sk--s"></i><i class="sk sk--p"></i></span><i class="sk sk--b"></i></span><span class="card card--show"><span class="show__head sk"></span><span class="card__body"><i class="sk sk--l"></i><i class="sk sk--l sk--s"></i><i class="sk sk--p"></i></span><i class="sk sk--b"></i></span><span class="card card--show"><span class="show__head sk"></span><span class="card__body"><i class="sk sk--l"></i><i class="sk sk--l sk--s"></i><i class="sk sk--p"></i></span><i class="sk sk--b"></i></span><span class="card card--show"><span class="show__head sk"></span><span class="card__body"><i class="sk sk--l"></i><i class="sk sk--l sk--s"></i><i class="sk sk--p"></i></span><i class="sk sk--b"></i></span><span class="card card--show"><span class="show__head sk"></span><span class="card__body"><i class="sk sk--l"></i><i class="sk sk--l sk--s"></i><i class="sk sk--p"></i></span><i class="sk sk--b"></i></span><span class="card card--show"><span class="show__head sk"></span><span class="card__body"><i class="sk sk--l"></i><i class="sk sk--l sk--s"></i><i class="sk sk--p"></i></span><i class="sk sk--b"></i></span><span class="card card--show"><span class="show__head sk"></span><span class="card__body"><i class="sk sk--l"></i><i class="sk sk--l sk--s"></i><i class="sk sk--p"></i></span><i class="sk sk--b"></i></span></div></div></div></div>
+   <div id="results" hidden>
+    <div class="list-head"><span id="count"></span><span class="vh" id="count-say" role="status"></span><button class="linkbtn" id="reset" type="button">Сбросить</button></div>
+    <div class="grid" id="list"></div>
+    <div class="empty" id="no-sum" hidden><b>Такой суммы сейчас нет</b><p>Выберите валюту, чтобы посмотреть все суммы:</p><div class="no-sum__curs" id="no-sum-curs"></div></div>
+    <div class="empty" id="empty" hidden><span class="mas empty__mas" aria-hidden="true"><img src="assets/iskorka-search.webp" width="156" height="138" alt="" loading="lazy"><svg class="mas__eyes" viewBox="-3 -8 156 138" aria-hidden="true"><g><ellipse cx="62.1" cy="61.5" rx="5" ry="6.6" fill="#141b3d"/><circle cx="64.0" cy="59" r="2" fill="#fff"/><circle cx="60.9" cy="64.2" r="1" fill="#fff"/><ellipse cx="87.4" cy="61.5" rx="5" ry="6.6" fill="#141b3d"/><circle cx="89.3" cy="59" r="2" fill="#fff"/><circle cx="86.2" cy="64.2" r="1" fill="#fff"/></g></svg></span><b>Ничего не нашлось</b><p>Попробуйте другое слово или посмотрите все объявления в профиле на Playerok.</p><a class="btn btn--line ext" href="https://playerok.com/profile/MolyaShop" target="_blank" rel="noopener noreferrer">Профиль на Playerok</a><button class="linkbtn" type="button" data-reset>Сбросить поиск</button></div>
+    <div class="empty-more" id="empty-more" hidden><p class="list-head">Возможно, нужное есть здесь:</p><div id="empty-sec"></div></div>
+   </div>
+  </section>
+
+  <div class="bottom"><svg class="wave" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true"><path class="wave__f" d="M0 10 C40 10 40 16 80 16 C120 16 120 6 160 6 C200 6 200 34 240 34 C280 34 280 24 320 24 C360 24 360 24 400 24 C440 24 440 10 480 10 C520 10 520 6 560 6 C600 6 600 6 640 6 C680 6 680 6 720 6 C760 6 760 24 800 24 C840 24 840 31 880 31 C920 31 920 16 960 16 C1000 16 1000 6 1040 6 C1080 6 1080 10 1120 10 C1160 10 1160 31 1200 31 V41 H0Z"/><path class="wave__l" d="M0 10 C40 10 40 16 80 16 C120 16 120 6 160 6 C200 6 200 34 240 34 C280 34 280 24 320 24 C360 24 360 24 400 24 C440 24 440 10 480 10 C520 10 520 6 560 6 C600 6 600 6 640 6 C680 6 680 6 720 6 C760 6 760 24 800 24 C840 24 840 31 880 31 C920 31 920 16 960 16 C1000 16 1000 6 1040 6 C1080 6 1080 10 1120 10 C1160 10 1160 31 1200 31"/></svg>
+   <section class="steps" id="how" aria-labelledby="how-title">
+    <h2 id="how-title">Как <span class="hl hl--mint">купить</span></h2>
+    <ol>
+     <li class="step"><span class="step__n">1</span><div><b>Выберите товар</b><span>Откройте каталог игры или приложения либо найдите товар поиском.</span></div></li>
+     <li class="step"><span class="step__n">2</span><div><b>Нажмите «Купить на Playerok»</b><span>Откроется объявление этого товара.</span></div></li>
+     <li class="step"><span class="step__n">3</span><div><b>Оплатите заказ на Playerok</b><span>Товар придёт в чат заказа.</span></div></li>
+    </ol>
+   </section>
+  </div>
+ </div>
+</main>
+
+<main id="section" class="wrap secview" hidden>
+ <a class="textlink back" href="#/all">← Все каталоги</a>
+ <header class="sec-head">
+  <span class="sec-head__art tint" id="sec-art"></span>
+  <div>
+   <h1 id="sec-title" tabindex="-1"></h1>
+  </div>
+ </header>
+ <div class="chips" id="sec-cats" role="group" aria-label="Категории раздела"></div>
+ <div class="chips chips--cur" id="sec-cur" role="group" aria-label="Валюта" hidden></div>
+ <div class="grid" id="sec-list"></div>
+ <section class="secmore" id="sec-more" aria-labelledby="sec-more-title" hidden><h2 id="sec-more-title"></h2><div class="grid" id="sec-more-list"></div></section>
+ <div class="more"><span>Не нашли нужное? Посмотрите все объявления в профиле.</span><a class="btn btn--line ext" href="https://playerok.com/profile/MolyaShop" target="_blank" rel="noopener noreferrer">Профиль на Playerok</a></div>
+</main>
+
+<main id="all" class="wrap allview" hidden>
+ <a class="textlink back" href="#/">← На главную</a>
+ <h1 id="all-title" tabindex="-1">Все <span class="hl">каталоги</span></h1>
+ <div id="all-groups"></div>
+ <div class="more"><span>Не нашли нужное? Посмотрите все объявления в профиле.</span><a class="btn btn--line ext" href="https://playerok.com/profile/MolyaShop" target="_blank" rel="noopener noreferrer">Профиль на Playerok</a></div>
+</main>
+
+<main id="gifts" class="wrap gifts" hidden>
+ <a class="textlink back" href="#/">← На главную</a>
+ <div class="gifts__grid">
+  <section aria-labelledby="gifts-title">
+   <div class="gifts__head">
+    <h1 class="gifts__title" id="gifts-title" tabindex="-1">Подарок за <span class="hl hl--sun">три покупки</span></h1>
+    <span class="mas gifts__mas" id="gifts-mas" aria-hidden="true"><img src="assets/iskorka-gift.webp" width="156" height="138" alt="" loading="lazy"><img class="mas__joy" src="assets/iskorka-joy.webp" width="156" height="138" alt="" loading="lazy"></span>
+   </div>
+   <ol class="steps3">
+    <li><h2>Купите любые три товара</h2><p class="steps3__note">И подтвердите получение каждого, если всё в порядке.</p><p class="steps3__carts emo" aria-hidden="true"><span>🛒</span><span>🛒</span><span>🛒</span></p></li>
+    <li><h2>Скопируйте сообщение</h2>
+     <p class="giftmsg" id="gift-message">Здравствуйте! У меня три покупки в MolyaShop, хочу получить подарок.</p>
+     <button class="btn btn--primary giftmsg__btn" id="copy-gift" type="button">Скопировать сообщение</button>
+     <p class="giftmsg__status" id="copy-status" role="status"></p></li>
+    <li><h2>Отправьте его в чат заказа</h2><p class="steps3__note">На Playerok, когда все три покупки завершены.</p></li>
+   </ol>
+  </section>
+  <section class="faq gifts__faq" aria-labelledby="faq-title">
+   <h2 class="faq__label" id="faq-title">Подробнее</h2>
+   <details><summary>Какие покупки учитываются?</summary><p>Любые завершённые заказы в MolyaShop на Playerok: три разных товара или один товар три раза. В каждом заказе нажмите «Подтвердить получение», если всё соответствует описанию.</p></details>
+   <details><summary>Можно получить ещё один подарок?</summary><p>Да, за каждые следующие три покупки. Заказы, за которые подарок уже получен, повторно не учитываются.</p></details>
+   <details><summary>Какой подарок я получу?</summary><p>Мы проверим покупки и предложим доступные варианты в чате заказа, а вы выберете подарок.</p></details>
+  </section>
+ </div>
+</main>
+
+<footer class="footer"><svg class="wave" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true"><path class="wave__f" d="M0 24 C40 24 40 31 80 31 C120 31 120 24 160 24 C200 24 200 24 240 24 C280 24 280 31 320 31 C360 31 360 31 400 31 C440 31 440 10 480 10 C520 10 520 10 560 10 C600 10 600 31 640 31 C680 31 680 24 720 24 C760 24 760 34 800 34 C840 34 840 31 880 31 C920 31 920 10 960 10 C1000 10 1000 6 1040 6 C1080 6 1080 24 1120 24 C1160 24 1160 16 1200 16 V41 H0Z"/><path class="wave__l" d="M0 24 C40 24 40 31 80 31 C120 31 120 24 160 24 C200 24 200 24 240 24 C280 24 280 31 320 31 C360 31 360 31 400 31 C440 31 440 10 480 10 C520 10 520 10 560 10 C600 10 600 31 640 31 C680 31 680 24 720 24 C760 24 760 34 800 34 C840 34 840 31 880 31 C920 31 920 10 960 10 C1000 10 1000 6 1040 6 C1080 6 1080 24 1120 24 C1160 24 1160 16 1200 16"/></svg>
+ <div class="wrap">
+  <a class="brand" href="#/" aria-label="molya.SHOP — на главную"><span class="wordmark">molya<i>.</i><small>SHOP</small></span></a>
+  <nav class="footer__links" aria-label="Ссылки на Playerok"><a class="ext" href="https://playerok.com/profile/MolyaShop" target="_blank" rel="noopener noreferrer">Профиль на Playerok</a><a class="ext" href="https://playerok.com/profile/MolyaShop/reviews" target="_blank" rel="noopener noreferrer">Отзывы</a><a href="#/gifts">Подарки</a></nav>
+  <p>© MolyaShop. Названия и логотипы принадлежат их правообладателям.</p>
+ </div>
+</footer>
+
+<nav class="tabbar" aria-label="Меню">
+ <a href="#/" data-nav="home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 11 8-7 8 7v8a1 1 0 0 1-1 1h-4.5v-6h-5v6H5a1 1 0 0 1-1-1z"/></svg><span>Главная</span></a>
+ <a href="#/all" data-nav="all"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/></svg><span>Каталоги</span></a>
+ <a href="#/gifts" data-nav="gifts"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h16v4H4zM5.5 13v7h13v-7M12 9v11M12 9C9 9 7.500 7.700 7.500 6.200 7.500 4.900 8.500 4 9.600 4 11.300 4 12 6 12 9ZM12 9c3 0 4.500-1.300 4.500-2.800C16.500 4.900 15.500 4 14.400 4 12.700 4 12 6 12 9Z"/></svg><span>Подарок</span></a>
+ <a href="https://playerok.com/profile/MolyaShop/reviews" target="_blank" rel="noopener noreferrer" aria-label="Отзывы на Playerok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 4 2.500 5.100 5.600.800-4 4 .900 5.600-5-2.600-5 2.600.900-5.600-4-4 5.600-.800z"/></svg><span>Отзывы</span></a>
+</nav>
+
+<div class="sheet" id="sheet" hidden>
+ <div class="sheet__bg" data-close></div>
+ <div class="sheet__panel" role="dialog" aria-modal="true" aria-labelledby="sheet-title">
+  <div class="sheet__art tint" id="sheet-art"></div>
+  <button class="sheet__x" type="button" data-close aria-label="Закрыть">×</button>
+  <div class="sheet__body">
+   <h2 id="sheet-title"></h2>
+   <p class="sheet__path" id="sheet-path"></p>
+   <p class="sheet__price" id="sheet-price" hidden></p>
+   <p class="sheet__desc" id="sheet-desc"></p>
+   <p class="note" id="sheet-note">Наличие и способ получения указаны в объявлении на Playerok.</p>
+   <div class="note gets" id="sheet-gets" hidden><h3>Что вы получите</h3><ul id="gets-list"></ul></div>
+   <a class="btn btn--primary btn--big ext" id="sheet-buy" href="https://playerok.com/profile/MolyaShop" target="_blank" rel="noopener noreferrer">Купить на Playerok</a>
+   <a class="textlink sheet__rev ext" href="https://playerok.com/profile/MolyaShop/reviews" target="_blank" rel="noopener noreferrer">Отзывы о магазине</a>
+   <section class="similar" id="sheet-similar" aria-labelledby="similar-title" hidden><h3 id="similar-title">Похожие товары</h3><div class="similar__list" id="similar-list"></div></section>
+  </div>
+ </div>
+</div>
+</body>
+</html>
